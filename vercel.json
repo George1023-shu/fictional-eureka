@@ -1,0 +1,12 @@
+{
+  "buildCommand": "npm run build:client && npm run build:server",
+  "outputDirectory": "dist/client",
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "/api" }
+  ],
+  "build": {
+    "env": {
+      "NODE_ENV": "production"
+    }
+  }
+}
